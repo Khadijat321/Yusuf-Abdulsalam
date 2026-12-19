@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+
 Sitemap: https://khadijat321.github.io/Yusuf-Abdulsalam/sitemap.xml
